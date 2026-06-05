@@ -1,0 +1,8 @@
+The Great Gatsby$&|F. Scott Fitzgerald$&|123-456-789-X$&|1
+Clean Code$&|Robert C. Martin$&|234-567-890-5$&|1
+The Hobbit$&|J.R.R. Tolkien$&|345-678-901-0$&|1
+Design Patterns$&|Erich Gamma$&|456-789-012-8$&|1
+1984$&|George Orwell$&|567-890-123-1$&|1
+Practical Object-Oriented Design in Ruby$&|Sandi Metz$&|678-901-234-3$&|1
+Brave New World$&|Aldous Huxley$&|789-012-345-5$&|1
+The Pragmatic Programmer$&|Andy Hunt$&|890-123-456-1$&|1
