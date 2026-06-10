@@ -1,0 +1,25 @@
+<h1>Public Articles</h1>
+
+<%= link_to "New Article", new_article_path %>
+
+<div id="articles">
+  <% @articles.each do |article| %>
+    <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+      <h2><%= link_to article.title, article_path(article) %></h2>
+      <p>By: <%= article.user.email %></p>
+      
+      <% if article.image.attached? %>
+        <div><%= image_tag article.image, style: "max-width: 200px;" %></div>
+      <% end %>
+
+      <% if user_signed_in? %>
+        <% if article.user == current_user %>
+          <%= link_to "Edit", edit_article_path(article) %> |
+          <%= link_to "Delete", article_path(article), method: :delete, data: { confirm: "Are you sure?" } %>
+        <% else %>
+          <%= button_to "Report Article", report_article_path(article), method: :patch %>
+        <% end %>
+      <% end %>
+    </div>
+  <% end %>
+</div>

@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  title: MyString
+  content: MyString
+  public: false
+  user: one
+  reports_count: 1
+
+two:
+  title: MyString
+  content: MyString
+  public: false
+  user: two
+  reports_count: 1
